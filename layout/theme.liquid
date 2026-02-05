@@ -4,6 +4,12 @@
   {{ content_for_header }}
 </head>
 <body>
+  <div id="header-group">
+    {% sections 'header-group' %}
+  </div>
+
   {{ content_for_layout }}
+
+  {% sections 'footer-group' %}
 </body>
 </html>
